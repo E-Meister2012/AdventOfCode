@@ -1,2 +1,2 @@
 ﻿using AdventOfCode_2025;
-Console.WriteLine($"The solution of the Laboratories problem is {Laboratories.GetInput()}");
+Console.WriteLine($"The solution of the Laboratories problem is {Factory.GetInput()}");
