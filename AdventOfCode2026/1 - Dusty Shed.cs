@@ -6,7 +6,7 @@ namespace AdventOfCode2026
     internal class DustyShed
     {
         static bool isSecond = false;
-        static Dictionary<int, int> idCounts = [];
+        static readonly Dictionary<int, int> idCounts = [];
         static Queue<string> fileQueue = [];
         static int result = 1;
         public static int GetInput()
