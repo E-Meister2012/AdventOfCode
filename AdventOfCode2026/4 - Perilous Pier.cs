@@ -28,12 +28,9 @@ namespace AdventOfCode2026
         {
             while (fileQueue.Count > 0)
             {
-                string current = "";
-                if (isSecond)
-                {
-                    while (fileQueue.Count > 0)
-                        current += fileQueue.Dequeue();
-                }
+                string current;
+                if(isSecond)
+                    current = string.Join("", fileQueue);
                 else
                     current = fileQueue.Dequeue();
                 if (current.Length == 1)
