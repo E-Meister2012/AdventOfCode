@@ -30,10 +30,7 @@ namespace AdventOfCode_2023
                 {
                     if (char.IsDigit(map[x, y]) || map[x, y] == '.')
                         continue;
-                    else
-                    {
-                        sum += (isSecondPart ? GetGearRatio(x, y) : LookAround(x, y));
-                    }
+                    sum += (isSecondPart ? GetGearRatio(x, y) : LookAround(x, y));
                 }
             return sum;
         }
