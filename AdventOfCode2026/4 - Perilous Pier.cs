@@ -16,9 +16,9 @@ namespace AdventOfCode2026
         public static int GetInput()
         {
             isSecond = InputGatherer.GetUserInput("Perilous Pier");
-            fileQueue = InputGatherer.GetInputs("4 - Perilous Pier");
             Stopwatch watch = new();
             watch.Restart();
+            fileQueue = InputGatherer.GetInputs("4 - Perilous Pier");
             Solve();
             watch.Stop();
             Console.WriteLine($"The program took {watch.ElapsedMilliseconds}ms");
